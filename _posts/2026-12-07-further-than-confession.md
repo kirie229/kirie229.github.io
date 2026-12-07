@@ -11,7 +11,7 @@ date: 2026-12-07
 
 但我认为，雨音真正动人的地方，并不在于她的故事有多么复杂。
 
-![](https://cdn.jsdelivr.net/gh/kirie229/picx-images-hosting@main/rein.png)
+![](https://cdn.jsdelivr.net/gh/kirie229/picgo-images-hosting@main/rein.png)
 
 事实上，她的个人线并不是一部需要反复咀嚼宏大命题的作品。它有相当多轻松、日常甚至略显套路的恋爱桥段，剧情的起伏也未必足以让所有人满意。可奇妙的是，这些看似平凡的日常，恰恰构成了她最难以替代的魅力。
 
@@ -31,10 +31,10 @@ date: 2026-12-07
 
 她或许不是剧情最深刻的女主，也未必拥有最复杂的角色弧光，但她提供了一种非常完整的情感许诺。她让玩家相信，恋爱不必永远停留在最初的怦然心动。月亮有盈亏，时间有彼岸，而那些曾经相遇的人，也可以在漫长岁月之后，依然是彼此故事里最重要的那个人。
 
-![](https://cdn.jsdelivr.net/gh/kirie229/picx-images-hosting@main/277f3b46357da3124d0c6bb20ff9ae3b179434910.png)
+![](https://cdn.jsdelivr.net/gh/kirie229/picgo-images-hosting@main/277f3b46357da3124d0c6bb20ff9ae3b179434910.png)
 
-![](https://cdn.jsdelivr.net/gh/kirie229/picx-images-hosting@main/fbe6c60faade2ebedc9e3fcf92942b9f179434910.png)
+![](https://cdn.jsdelivr.net/gh/kirie229/picgo-images-hosting@main/fbe6c60faade2ebedc9e3fcf92942b9f179434910.png)
 
-![](https://cdn.jsdelivr.net/gh/kirie229/picx-images-hosting@main/dd6a5f2ddb3d26ccd11eef1ff3862a09179434910.png)
+![](https://cdn.jsdelivr.net/gh/kirie229/picgo-images-hosting@main/dd6a5f2ddb3d26ccd11eef1ff3862a09179434910.png)
 
 **所谓月之彼岸，大概就是即使青春已经远去，仍然有人愿意与你一起，把那个未完待续的故事写到最后。**
