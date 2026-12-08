@@ -2,7 +2,7 @@
 layout: post
 title: 简单注册 Muse
 date: 2026-12-08
-categories: featured
+categories: guides
 ---
 
 Muse 是 Meta 推出的个人 AI 智能体，直接注册会提示加入候补白名单。其实不用绑卡，也不用纯净 IP，用网页代理就能绕过去，1 分钟注册好。
