@@ -294,7 +294,7 @@ a:hover { color: var(--pink); text-decoration: none; }
   flex-wrap: wrap;
   max-width: 1080px;
   margin: 0 auto;
-  padding: 48px 90px 48px 28px;
+  padding: 48px 28px;
 }
 .footer-brand {
   font-family: "Anton", sans-serif;
@@ -320,15 +320,48 @@ a:hover { color: var(--pink); text-decoration: none; }
 }
 .footer-meta a { color: #f2f2f2; }
 .footer-meta a:hover { color: var(--pink); }
-.footer-vertical {
+.footer-icon {
+  vertical-align: -3px;
+  margin-right: 9px;
+}
+.footer-avatar {
+  position: relative;
+  flex: 0 0 auto;
+  align-self: center;
+}
+.footer-avatar img {
+  display: block;
+  width: 118px;
+  height: 118px;
+  object-fit: cover;
+  border: 1px solid #555;
+  filter: saturate(.92) contrast(1.03);
+}
+.footer-avatar::before,
+.footer-avatar::after {
+  content: "";
   position: absolute;
-  right: 26px;
-  top: 50%;
-  transform: translateY(-50%);
-  writing-mode: vertical-rl;
-  font-size: 34px;
-  font-weight: 700;
-  letter-spacing: .2em;
+  width: 20px;
+  height: 20px;
+  border: 3px solid var(--pink);
+  z-index: 1;
+}
+.footer-avatar::before {
+  top: 8px; left: 8px;
+  border-right: 0; border-bottom: 0;
+}
+.footer-avatar::after {
+  bottom: 34px; right: 8px;
+  border-left: 0; border-top: 0;
+}
+.footer-avatar-name {
+  display: block;
+  font-family: "Space Mono", monospace;
+  font-size: 12px;
+  letter-spacing: .34em;
+  text-align: center;
+  color: #ccc;
+  margin-top: 8px;
 }
 
 @media (max-width: 720px) {
@@ -340,6 +373,6 @@ a:hover { color: var(--pink); text-decoration: none; }
   .post-list > li { gap: 14px; padding: 16px 2px; }
   .post-list h3 { font-size: 18px; }
   .post-list .post-meta { font-size: 11px; }
-  .footer-inner { padding: 40px 70px 40px 18px; }
-  .footer-vertical { font-size: 26px; right: 16px; }
+  .footer-inner { padding: 40px 18px; }
+  .footer-avatar img { width: 92px; height: 92px; }
 }
