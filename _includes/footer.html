@@ -1,26 +1,16 @@
 <footer class="site-footer h-card">
   <data class="u-url" href="{{ "/" | relative_url }}"></data>
-
-  <div class="wrapper">
-
-    <h2 class="footer-heading">因果乃旋转纺车，光影之多面明镜</h2>
-
-    <div class="footer-col-wrapper">
-      <div class="footer-col footer-col-1">
-        <ul class="contact-list">
-          <li class="p-name">浮世苍茫，不过瞬逝幻梦</li>
-        </ul>
-      </div>
-
-      <div class="footer-col footer-col-2">
-        {%- include social.html -%}
-      </div>
-
-      <div class="footer-col footer-col-3">
-        <p>{{- site.description | escape -}}</p>
-      </div>
+  <div class="footer-inner">
+    <div>
+      <p class="footer-brand">Kirie <span>Gensokyo</span></p>
+      <p class="footer-line">因果乃旋转纺车，光影之多面明镜</p>
+      <p class="footer-sub">浮世苍茫，不过瞬逝幻梦</p>
     </div>
-
+    <div class="footer-meta">
+      <p>{{ site.description | escape }}</p>
+      <p><a href="mailto:torunoctchill7@gmail.com">torunoctchill7@gmail.com</a></p>
+      <p><a href="https://github.com/kirie229">GitHub @kirie229 ↗</a></p>
+    </div>
+    <div class="footer-vertical">キリエ</div>
   </div>
-
 </footer>

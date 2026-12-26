@@ -4,23 +4,19 @@ title: Featured
 permalink: /featured/
 ---
 
-<div style="display: flex; gap: 12px; margin-bottom: 20px;">
-  <a href="{{ "/" | relative_url }}" style="padding: 6px 18px; border: 1px solid #999; border-radius: 20px; text-decoration: none; color: #333; background-color: rgba(255,255,255,0.6);">Posts</a>
-  <a href="{{ "/featured/" | relative_url }}" style="padding: 6px 18px; border: 1px solid #333; border-radius: 20px; text-decoration: none; color: #fff; background-color: #333;">Featured</a>
-  <a href="{{ "/guides/" | relative_url }}" style="padding: 6px 18px; border: 1px solid #999; border-radius: 20px; text-decoration: none; color: #333; background-color: rgba(255,255,255,0.6);">Guides</a>
-  <a href="{{ "/acg/" | relative_url }}" style="padding: 6px 18px; border: 1px solid #999; border-radius: 20px; text-decoration: none; color: #333; background-color: rgba(255,255,255,0.6);">ACG</a>
+<div class="cat-tabs cat-tabs-links">
+  <a href="{{ "/blog/#posts" | relative_url }}">Posts<small>随笔与记录</small></a>
+  <a class="active" href="{{ "/featured/" | relative_url }}">Featured<small>精选资源</small></a>
+  <a href="{{ "/guides/" | relative_url }}">Guides<small>教程与网站</small></a>
+  <a href="{{ "/acg/" | relative_url }}">ACG<small>二次元收藏</small></a>
 </div>
 
 <ul class="post-list">
 {%- for post in site.categories.featured -%}
   <li>
-    {%- assign date_format = site.minima.date_format | default: "%b %-d, %Y" -%}
-    <span class="post-meta">{{ post.date | date: date_format }}</span>
-    <h3>
-      <a class="post-link" href="{{ post.url | relative_url }}">
-        {{ post.title | escape }}
-      </a>
-    </h3>
+    <span class="post-meta">{{ post.date | date: "%Y.%m.%d" }}</span>
+    <h3><a class="post-link" href="{{ post.url | relative_url }}">{{ post.title | escape }}</a></h3>
+    <span class="post-arrow">↗</span>
   </li>
 {%- endfor -%}
 </ul>

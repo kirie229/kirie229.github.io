@@ -3,39 +3,94 @@ layout: default
 ---
 
 <div class="home">
-  {%- if page.title -%}
-    <h1 class="page-heading">{{ page.title }}</h1>
-  {%- endif -%}
+  <p class="kicker">Kirie Archive / All Sections</p>
+  <h1 class="mega-heading">Index <span class="mega-italic">blog</span></h1>
 
   {{ content }}
 
-  {%- if site.posts.size > 0 -%}
-    <div style="display: flex; gap: 12px; margin-bottom: 20px;">
-      <a href="{{ "/" | relative_url }}" style="padding: 6px 18px; border: 1px solid #333; border-radius: 20px; text-decoration: none; color: #fff; background-color: #333;">Posts</a>
-      <a href="{{ "/featured/" | relative_url }}" style="padding: 6px 18px; border: 1px solid #999; border-radius: 20px; text-decoration: none; color: #333; background-color: rgba(255,255,255,0.6);">Featured</a>
-      <a href="{{ "/guides/" | relative_url }}" style="padding: 6px 18px; border: 1px solid #999; border-radius: 20px; text-decoration: none; color: #333; background-color: rgba(255,255,255,0.6);">Guides</a>
-      <a href="{{ "/acg/" | relative_url }}" style="padding: 6px 18px; border: 1px solid #999; border-radius: 20px; text-decoration: none; color: #333; background-color: rgba(255,255,255,0.6);">ACG</a>
-    </div>
+  <div class="cat-tabs" role="tablist">
+    <button type="button" data-tab="posts" class="active">Posts<small>随笔与记录</small></button>
+    <button type="button" data-tab="featured">Featured<small>精选资源</small></button>
+    <button type="button" data-tab="guides">Guides<small>教程与网站</small></button>
+    <button type="button" data-tab="acg">ACG<small>二次元收藏</small></button>
+  </div>
+
+  <section class="cat-panel" data-panel="posts">
     <ul class="post-list">
       {%- for post in site.posts -%}
       {%- unless post.categories contains "featured" or post.categories contains "guides" or post.categories contains "acg" -%}
       <li>
-        {%- assign date_format = site.minima.date_format | default: "%b %-d, %Y" -%}
-        <span class="post-meta">{{ post.date | date: date_format }}</span>
-        <h3>
-          <a class="post-link" href="{{ post.url | relative_url }}">
-            {{ post.title | escape }}
-          </a>
-        </h3>
-        {%- if site.show_excerpts -%}
-          {{ post.excerpt }}
-        {%- endif -%}
+        <span class="post-meta">{{ post.date | date: "%Y.%m.%d" }}</span>
+        <h3><a class="post-link" href="{{ post.url | relative_url }}">{{ post.title | escape }}</a></h3>
+        <span class="post-arrow">↗</span>
       </li>
       {%- endunless -%}
       {%- endfor -%}
     </ul>
+  </section>
 
-    <p class="rss-subscribe">subscribe <a href="{{ "/feed.xml" | relative_url }}">via RSS</a></p>
-  {%- endif -%}
+  <section class="cat-panel" data-panel="featured" hidden>
+    <ul class="post-list">
+      {%- for post in site.categories.featured -%}
+      <li>
+        <span class="post-meta">{{ post.date | date: "%Y.%m.%d" }}</span>
+        <h3><a class="post-link" href="{{ post.url | relative_url }}">{{ post.title | escape }}</a></h3>
+        <span class="post-arrow">↗</span>
+      </li>
+      {%- endfor -%}
+    </ul>
+  </section>
 
+  <section class="cat-panel" data-panel="guides" hidden>
+    <ul class="post-list">
+      {%- for post in site.categories.guides -%}
+      <li>
+        <span class="post-meta">{{ post.date | date: "%Y.%m.%d" }}</span>
+        <h3><a class="post-link" href="{{ post.url | relative_url }}">{{ post.title | escape }}</a></h3>
+        <span class="post-arrow">↗</span>
+      </li>
+      {%- endfor -%}
+    </ul>
+  </section>
+
+  <section class="cat-panel" data-panel="acg" hidden>
+    <ul class="post-list">
+      {%- for post in site.categories.acg -%}
+      <li>
+        <span class="post-meta">{{ post.date | date: "%Y.%m.%d" }}</span>
+        <h3><a class="post-link" href="{{ post.url | relative_url }}">{{ post.title | escape }}</a></h3>
+        <span class="post-arrow">↗</span>
+      </li>
+      {%- endfor -%}
+    </ul>
+  </section>
+
+  <p class="rss-subscribe">RSS · <a href="{{ "/feed.xml" | relative_url }}">feed.xml ↗</a></p>
 </div>
+
+<script>
+(function () {
+  var tabs = document.querySelectorAll('.cat-tabs [data-tab]');
+  var panels = document.querySelectorAll('.cat-panel');
+  function show(name) {
+    var found = false;
+    tabs.forEach(function (t) {
+      var on = t.getAttribute('data-tab') === name;
+      t.classList.toggle('active', on);
+      if (on) found = true;
+    });
+    if (!found) name = 'posts';
+    panels.forEach(function (p) {
+      p.hidden = p.getAttribute('data-panel') !== name;
+    });
+  }
+  tabs.forEach(function (t) {
+    t.addEventListener('click', function () {
+      var name = t.getAttribute('data-tab');
+      show(name);
+      history.replaceState(null, '', '#' + name);
+    });
+  });
+  show((location.hash || '#posts').slice(1));
+})();
+</script>
