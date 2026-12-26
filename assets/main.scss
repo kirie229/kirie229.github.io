@@ -331,8 +331,8 @@ a:hover { color: var(--pink); text-decoration: none; }
 }
 .footer-avatar img {
   display: block;
-  width: 118px;
-  height: 118px;
+  width: 136px;
+  height: 136px;
   object-fit: cover;
   border: 1px solid #555;
   filter: saturate(.92) contrast(1.03);
@@ -351,17 +351,19 @@ a:hover { color: var(--pink); text-decoration: none; }
   border-right: 0; border-bottom: 0;
 }
 .footer-avatar::after {
-  bottom: 34px; right: 8px;
+  bottom: 8px; right: 8px;
   border-left: 0; border-top: 0;
 }
 .footer-avatar-name {
-  display: block;
+  position: absolute;
+  left: 0;
+  bottom: 0;
+  background: var(--ink);
+  color: #fff;
   font-family: "Space Mono", monospace;
-  font-size: 12px;
-  letter-spacing: .34em;
-  text-align: center;
-  color: #ccc;
-  margin-top: 8px;
+  font-size: 11px;
+  letter-spacing: .3em;
+  padding: 3px 8px 3px 11px;
 }
 
 @media (max-width: 720px) {
@@ -374,5 +376,5 @@ a:hover { color: var(--pink); text-decoration: none; }
   .post-list h3 { font-size: 18px; }
   .post-list .post-meta { font-size: 11px; }
   .footer-inner { padding: 40px 18px; }
-  .footer-avatar img { width: 92px; height: 92px; }
+  .footer-avatar img { width: 104px !important; height: 104px !important; }
 }
