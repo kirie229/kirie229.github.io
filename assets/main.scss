@@ -254,6 +254,16 @@ a:hover { color: var(--pink); text-decoration: none; }
   overflow-x: auto;
 }
 .post-content pre code { background: transparent; color: inherit; padding: 0; }
+/* minima 的 .highlighter-rouge .highlight 底色会盖过上面的 pre 深色底，
+   造成白字压浅底看不清（2026-12-28 Anime Garden 篇），这里强制压回黑底白字 */
+.post-content .highlighter-rouge .highlight,
+.post-content div.highlight,
+.post-content pre.highlight {
+  background: var(--ink);
+  color: #f2f2f2;
+}
+.post-content .highlight code,
+.post-content .highlight code span { color: #f2f2f2; background: transparent; }
 .back-link {
   font-family: "Space Mono", monospace;
   font-size: 13px;
