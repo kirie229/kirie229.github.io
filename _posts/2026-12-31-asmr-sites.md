@@ -22,8 +22,8 @@ categories: acg
 | [ASMR基佬中心](https://www.asmr.pw/) | 中文 ASMR 资源站，名字是玩梗，内容以同人音声资源整理为主。 |
 | [ASMR域](https://www.asmrbbs.com/) | 中文论坛型站点，主打日本 ASMR 与 NicoNico、Fanbox、Fantia 的会员限定资源分享。 |
 | [同人音声の部屋](https://doonroom.blog.jp/) | 日文博客型资源站，按作品发文整理，适合顺着作者挖旧作。 |
-| [Hentai Share](https://hentai-share.com/) | 综合资源分享站，音声是其中一部分。整理时未能验证可达性，失效的话告诉我删掉。 |
-| [ASMRDD](https://www.asmrdd.com/) | ASMR 资源站。整理时未能验证可达性，失效的话告诉我删掉。 |
+| [Hentai Share](https://hentai-share.com/) | 综合资源分享站，音声是其中一部分。|
+| [ASMRDD](https://www.asmrdd.com/) | ASMR 资源站。|
 
 ## 补充站点
 
@@ -51,4 +51,4 @@ categories: acg
 
 找具体作品优先 ASMR Online，用 RJ 号搜最准。随便刷新作去 Japanese ASMR 或 asmr18.fans。中文资源和会员限定内容看 ASMR域 与基佬中心。Telegram 频道适合蹲更新推送，看到喜欢的再去站里找完整版。
 
-这类站点域名换得勤，打不开先换镜像域名或等几天，不要在仿冒站上输账号密码。收藏夹里失效的我会不定期清理，新站攒够了再补进这篇。
+这类站点域名换得勤，打不开先换镜像域名或等几天，不要在仿冒站上输账号密码。
